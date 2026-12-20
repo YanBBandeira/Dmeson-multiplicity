@@ -263,7 +263,7 @@ for dinamica in dinamicas:
                     Line2D(
                         [], [],
                         linestyle="none",
-                        label=rf"{sistema_label} collision $\vert$ {dinamica} QCD",
+                        label=rf"{sistema_label} collision $\vert$ {dinamica}",
                     ),
                     Line2D(
                         [], [],
@@ -337,4 +337,4 @@ for dinamica in dinamicas:
 
                 plt.close(fig)
 
-                print(f"Saved: {output_path}")
+                print(f"Saved: {dinamica}/{observavel}/{pt_cut}/{sistema}")
